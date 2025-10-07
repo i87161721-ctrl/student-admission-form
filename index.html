@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENT ADMISSION FORM</title>
+</head>
+
+<body bgcolor="#eaf6ff" text="#000000">
+    <h1 align="center">
+        <font color="royalblue">STUDENT ADMISSION FORM</font>
+    </h1>
+    <p align="center"><em>Please complete all required fields. All information will remain confidential.</em></p>
+    <hr color="royalblue" width="60%">
+    <form style="width:60%; margin: auto;">
+        <fieldset>
+            <legend><strong style="color:royalblue;">Personal Information</strong></legend>
+            <label>Full Name:</label>
+            <input type="text" name="fullname" placeholder="Enter your full name" required><br><br>
+            <label>Father's Name:</label>
+            <input type="text" name="fathername" placeholder="Enter father's name" required><br><br>
+            <labe>Mother's Name:</labe>
+            <input type="text" name="Mothername" placeholder="Enter mother's name" required><br><br>
+            <label>Guardian's Name:</label>
+            <input type="text" name="guardian" placeholder="Enter guardian's name" size="40"><br><br>
+            <label>CNIC:</label>
+            <input type="text" name="cnic" placeholder="12345-6789012-3" required><br><br>
+            <label>Email Address</label>
+            <input type="email" name="email" placeholder="example@gmail.com" required><br><br>
+            <lable>Phone Number:</lable>
+            <input type="tel" name="phone" placeholder="0314-1234567" required><br><br>
+            <lable>Date Of Birth</lable>
+            <input type="date" name="dob" required><br><br>
+            <lable>Gender:</lable>
+            <input type="radio" name="gender" value="male">Male
+            <input type="radio" name="gender" value="female">Female
+            <input type="radio" name="gender" value="other">Other<br><br>
+            <label>Upload Profile Photo: </label>
+            <input type="file" name="photo"><br><br>
+        </fieldset>
+        <fieldset>
+            <legend><strong style="color:royalblue ;">Contact & address</strong></legend>
+            <lable>Permanent Address</lable>
+            <textarea name="address" rows="3" cols="29" placeholder="House, street, City, Province"
+                required></textarea><br><br>
+            <lable>City:</lable>
+            <select name="City">
+                <option>Karachi</option>
+                <option>Hydrabad</option>
+                <option>Peshawar</option>
+                <option>Lahore</option>
+                <option>Quetta</option>
+                <option>Other</option>
+            </select><br><br>
+        </fieldset>
+        <fieldset>
+            <legend><strong style="color: royalblue;">Previous Education</strong></legend>
+            <lable>Last Attended School / Collage:</lable>
+            <input type="text" name="school-name" placeholder="Enter Institution Name" required><br><br>
+            <lable>Last Classed Passed:</lable>
+            <input type="text" name="last-class" placeholder="e.g,10th"><br><br>
+            <label>Year Of Passing:</label>
+            <input type="number" name="passing-year" min="2000" max="2025"><br><br>
+        </fieldset>
+        <fieldset>
+            <legend><strong style="color: royalblue;">Academic Details:</strong></legend>
+            <label>Roll Number:</label>
+            <input type="number" name="roll" placeholder="Enter Roll Number"><br><br>
+            <label>Class:</label>
+            <select name="class">
+                <option>5th</option>
+                <option>6th</option>
+                <option>7th</option>
+                <option>8th</option>
+                <option>9th</option>
+                <option>10th</option>
+                <option>11th</option>
+                <option>12th</option>
+            </select><br><br>
+            <label>Subjects (choose all that apply):</label>
+            <input type="checkbox" name="subject" value="math">Maths
+            <input type="checkbox" name="subject" value="science">science
+            <input type="checkbox" name="subject" value="english">English
+            <input type="checkbox" name="subject" value="computer">Computer Science
+            <input type="checkbox" name="subject" value="islamiat">Islamiat
+            <input type="checkbox" name="subject" value="pst">Pakistan Studies <br><br>
+            <lable>Upload Last Report Card:</lable>
+            <input type="file" name="report-card">
+            <label>Average Grade (%):</label>
+            <input type="number" name="Average" min="0" max="100" placeholder="e.g 82">
+        </fieldset>
+        <fieldset>
+            <legend><strong style="color: royalblue;">Course Preferences</strong></legend>
+            <lable>Preffered Class Type:</lable>
+            <input type="radio" name="class-type" value="online">online
+            <input type="radio" name="class-type" value="practical">practical<br><br>
+            <lable>Preffered Study Time</lable>
+            <input type="time" name="stydy-time"><br><br>
+            <lable>Interested Computer Courses:</lable>
+            <input type="checkbox" name="course" value="ms-office">MS-Office
+            <input type="checkbox" name="course" value="web-design">Web-Designing
+            <input type="checkbox" name="course" value="python">Python Programming
+            <input type="checkbox" name="course" value="c++">C++
+            <input type="checkbox" name="course" value="graphic">Graphic-Designing
+            <input type="checkbox" name="course" value="data=entry">Data-Entry <br><br>
+            <lable>Preffered Duration</lable>
+            <select name="duration">
+                <option>1 Month</option>
+                <option>3 Month</option>
+                <option>6 Month</option>
+                <option>1 Year</option>
+            </select><br><br>
+        </fieldset>
+        <fieldset>
+            <legend><strong style="color: royalblue;">Transport & Hostel:</strong></legend>
+            <lable>Do You Need Transport Facility?</lable>
+            <input type="radio" name="transport" value="yes">YES
+            <input type="radio" name="transport" value="no">NO <br><br>
+            <label>Do You Need Hostel Accommodation?</label>
+            <input type="radio" name="transport" value="yes">YES
+            <input type="radio" name="transport" value="no">NO <br><br>
+        </fieldset>
+        <fieldset>
+            <legend><strong style="color: royalblue;">Payment Information:</strong></legend>
+            <lable>Mode Of Payment:</lable>
+            <input type="radio" name="payment" value="cash"> Cash
+            <input type="radio" name="payment" value="bank"> Bank Transfer
+            <input type="radio" name="payment" value="online"> Online Payment<br><br>
+             <label>Transaction / Receipt No.:</label>
+             <input type="text" name="payment-id" placeholder="Enter Transaction Number">
+        </fieldset>
+ <fieldset>
+      <legend><strong style="color:royalblue;">Enrollment Details</strong></legend>
+
+      <label>Preferred Student ID (optional):</label>
+      <input type="text" name="student_id"><br><br>
+      <label>Enrollment Date:</label>
+      <input type="date" name="enroll_date"><br><br>
+    </fieldset>
+     <fieldset>
+      <legend><strong style="color:royalblue;">Parents & Emergency Contact</strong></legend>
+
+      <label>Father / Guardian Phone:</label>
+      <input type="tel" name="parent_phone" placeholder="0300-1234567"><br>
+
+      <label>Mother's Phone (optional):</label>
+      <input type="tel" name="mother_phone" placeholder="0300-7654321"><br>
+
+      <label>Emergency Contact (Name & Number):</label>
+      <input type="text" name="emergency" placeholder="Name - 03xx-xxxxxxx"><br>
+    </fieldset>
+
+  <center>
+      <input type="submit" value="Submit Form" style="color:royalblue;">
+      <input type="reset" value="Clear All" style="color:royalblue;"><br><br>
+      <th>Note: Please review all details before submitting.</th>
+      <hr color="royalblue" width="60%">
+      <hr color="royalblue" width="40%">
+      <h1><font color="royalblue">Thank you for filling the form!</font></h1>
+    </center>
+ </form>
+
+</body>
+
+</html>
